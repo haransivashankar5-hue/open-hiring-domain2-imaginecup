@@ -1,0 +1,22 @@
+Setup check   29-12-2026 10:44
+System        Darwin 27.2.0
+Python        3.14.3
+Git           git version 2.54.0 (Apple Git-157)
+Jupyter       not installed
+
+1. grade(84)           : A+
+2. is_leap(2028)       : True
+3. fizzbuzz(15)        : 1 2 Fizz 4 Buzz Fizz 7 8 Fizz Buzz 11 Fizz 13 14 FizzBuzz
+4. primes below 30     : [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]
+5. reverse_number(1204): 4021
+
+test_fizzbuzz (test_exercises.TestExercises.test_fizzbuzz) ... ok
+test_grade_boundaries (test_exercises.TestExercises.test_grade_boundaries) ... ok
+test_leap_years (test_exercises.TestExercises.test_leap_years) ... ok
+test_primes (test_exercises.TestExercises.test_primes) ... ok
+test_reverse (test_exercises.TestExercises.test_reverse) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
